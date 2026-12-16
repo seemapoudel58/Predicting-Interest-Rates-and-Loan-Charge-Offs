@@ -1,0 +1,9 @@
+Task,Issue,Affected Count,Treatment,Reason,Remaining Rows
+Regression,Constant columns,17,Drop,Columns have no variation in training data,15369
+Regression,More than 95% missing,1,Drop,Very little observed information,15369
+Regression,High-cardinality text columns,3,Drop,Avoid excessive categorical expansion,15369
+Regression,Unprocessed date columns,0,Drop,Dates require justified feature engineering,15369
+Classification,Constant columns,17,Drop,Columns have no variation in training data,14764
+Classification,More than 95% missing,1,Drop,Very little observed information,14764
+Classification,High-cardinality text columns,3,Drop,Avoid excessive categorical expansion,14764
+Classification,Unprocessed date columns,0,Drop,Dates require justified feature engineering,14764

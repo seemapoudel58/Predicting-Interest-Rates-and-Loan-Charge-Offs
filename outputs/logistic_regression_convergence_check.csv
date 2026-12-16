@@ -1,0 +1,2 @@
+C,class_weight,tol,max_iter,iterations_used,train_f1,val_f1,val_precision,val_recall,val_accuracy,convergence_warning,warnings
+1.0,balanced,0.001,5000,921,0.4623872964607724,0.42930287514769594,0.31054131054131057,0.6951530612244898,0.705547652916074,False,
